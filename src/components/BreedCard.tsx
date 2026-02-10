@@ -34,7 +34,7 @@ export const BreedCard = ({ breed }: Props) => {
     <Link href={`/details/${breed.id}`} asChild>
       <PressableBox
         width={CARD_WIDTH}
-        backgroundColor="white"
+        backgroundColor="backgroundSurface"
         borderRadius="s16"
         marginBottom="s20"
         overflow="hidden"
